@@ -1,0 +1,424 @@
+{
+  "experiment": "EXP135",
+  "title": "BDG2 matched TiDE baseline",
+  "copied_sources": [
+    {
+      "file": "trainer.py",
+      "source": "experiments/exp130_bdg2_detached_crps_confirmation/results/detached_crps_confirmation_20261120_151426_213670/source/trainer.py",
+      "sha256": "03d8cf1ed9aa08765494d726ec513cd569d45a3a0d3c4526452616ec340a5806"
+    },
+    {
+      "file": "selection.py",
+      "source": "experiments/exp130_bdg2_detached_crps_confirmation/results/detached_crps_confirmation_20261120_151426_213670/source/selection.py",
+      "sha256": "b0e9a1761f90f5626ac29c5466a43404c8f7a72223cd56df41b115f215a41d58"
+    },
+    {
+      "file": "artifact_audit.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/artifact_audit.py",
+      "sha256": "2501316f9a2a0d90d12fc24a13838ffe9364bdf1b5c562dd32e95c4c02f48fb0"
+    },
+    {
+      "file": "conditioning.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/conditioning.py",
+      "sha256": "a9b22e7df4d729f0e237152b777d8bd140eec33a1071b7bc685831d114af6bcf"
+    },
+    {
+      "file": "role_data.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/role_data.py",
+      "sha256": "6da90e6de1f7ea447424ab7f5886d1496269c388712621227d3b6fb46c46f797"
+    },
+    {
+      "file": "metrics.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/metrics.py",
+      "sha256": "77d31677e7192db9933702a4544ab8bb53c29f8797e6cd0cdbb9ae82f350984b"
+    },
+    {
+      "file": "reference_metrics.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/reference_metrics.py",
+      "sha256": "5eecb7997d7398f85009cf454297eccd350ecb9557f1983505f4ab483a769e5f"
+    },
+    {
+      "file": "legacy_metrics.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/legacy_metrics.py",
+      "sha256": "2b7884d484224146e237437cac6c77f1b9ae433ac8d673c96d2038e214e89a1b"
+    },
+    {
+      "file": "subgroup_analysis.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/subgroup_analysis.py",
+      "sha256": "5908df5c0392a0c3736a45989d35c691247177dca5001376f47222cd385ae314"
+    },
+    {
+      "file": "selection_analysis.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/selection_analysis.py",
+      "sha256": "9c077269355c7036f042636d1fdee4bbae020723dd6ebb037d0c4a4b39b15487"
+    }
+  ],
+  "adapted_sources": [
+    {
+      "file": "objectives.py",
+      "source": "experiments/exp130_bdg2_detached_crps_confirmation/results/detached_crps_confirmation_20261120_151426_213670/source/objectives.py",
+      "sha256": "690a3bc3fea73fa8406450cc91d99dd7965dbdc1640c538dfe49b74b5ea0fab5",
+      "change": "Balanced Huber and cosine schedule only; score helpers import local reference_metrics."
+    },
+    {
+      "file": "plotting.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/plotting.py",
+      "sha256": "67afff9c1728559147bfc55bf5936898b479d682de93c3032ff51680102b8317",
+      "change": "Add TiDE color and label complete frozen comparison; show exact selection zeros."
+    }
+  ],
+  "references": {
+    "paper": "https://openreview.net/pdf?id=pCbC3aQB5w",
+    "publication": "Transactions on Machine Learning Research (2023)",
+    "official_code": "https://github.com/google-research/google-research/tree/master/tide",
+    "model_reference": "https://raw.githubusercontent.com/google-research/google-research/master/tide/models.py",
+    "electricity_reference": "https://raw.githubusercontent.com/google-research/google-research/master/tide/scripts/electricity.sh",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/google-research/google-research/blob/master/LICENSE",
+    "accessed_at": "2026-11-21T13:56:23.121Z",
+    "implementation": "Independent PyTorch implementation of the architecture; no upstream source file copied."
+  },
+  "parent_delivery": {
+    "path": "experiments/exp134_bdg2_empirical_audit/delivery/delivery_manifest.json",
+    "sha256": "9cc6bb1b98055baf10ac9c1d9d81706088121c64347849a4b9ee97c8c089e77f"
+  },
+  "parent_runs": {
+    "audit": {
+      "path": "experiments/exp134_bdg2_empirical_audit/results/audit_20261121_213926_262624",
+      "exitCode": 0,
+      "output_manifest_sha256": "162e1f9154c1f642be93e580470f5ec9f8cb5ffafcade3c7355285b3a42a87eb"
+    },
+    "analysis": {
+      "path": "experiments/exp134_bdg2_empirical_audit/results/analysis_20261121_213943_387965",
+      "exitCode": 0,
+      "output_manifest_sha256": "45f177bac15e9b32d4a78a1ad1ce8a61b4c5a5d5e3b68e88caf306e6a92c71dc"
+    },
+    "verify": {
+      "path": "experiments/exp134_bdg2_empirical_audit/results/verify_20261121_214018_863025",
+      "exitCode": 0,
+      "output_manifest_sha256": "950ec9e2d3a0365518d826fa10b6a461409006750aa600ac4996046daeafb90b"
+    }
+  },
+  "inputs": {
+    "cache_parent": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045",
+    "parent_manifest_sha256": "19b07e430b99adb64c67731f88a4f92225d120ff8bab7cfcfbba9f4e49f95c87",
+    "caches": {
+      "fit": {
+        "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/data/fit.npz",
+        "sha256": "a709b0da46bae2794cc5cb9b84ad11abe91c061d4202410edbe00dae150b68e2",
+        "n_origins": 279668,
+        "n_buildings": 822,
+        "n_sites": 10,
+        "year": 2016,
+        "feature_sha256": "e5f69d7983e5d91a9498205088fe3140f8f47725a043d3154ac08477fd22f975",
+        "augmented_sha256": "0280fb0bd0d448a4145d52b54bf38de1035fab639c2ce8a28e46ec0dfadab537"
+      },
+      "monitor": {
+        "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/data/monitor.npz",
+        "sha256": "bb588310492db37d295d8c3b41bdade5436025c30cd083012cee68248f629946",
+        "n_origins": 269859,
+        "n_buildings": 797,
+        "n_sites": 9,
+        "year": 2017,
+        "feature_sha256": "d2ca0668cebbe271c4868d17e57be82cab4fe1445de4843e9b87b97dcdf97d10",
+        "augmented_sha256": "789c112c1ae4644671de8d279c9081b9b434ba91183d5d249cd632e77e4d0f15"
+      },
+      "external_development": {
+        "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/data/external_development.npz",
+        "sha256": "100172cfa087c89e77b04e5379fe3a5cac3db7d93a7786268d335ec4b4611323",
+        "n_origins": 137695,
+        "n_buildings": 441,
+        "n_sites": 5,
+        "year": 2017,
+        "feature_sha256": "21ad86747cdc09a955f4cc94709e9e434da8087a206f5932799c519de7279f63",
+        "augmented_sha256": "7d026554f292b8c3585eaf2ed55e2199318da5980efa4ead7275e58fbdcda1d5"
+      }
+    },
+    "official_electricity": {
+      "path": "data/external_candidates_20261021/bdg2/electricity.csv",
+      "bytes": 174239039,
+      "sha256": "039d909d8981e2d69eaeb366144e6ab7e84fa5e7e216aee42bddd95384a66418"
+    },
+    "metadata": {
+      "path": "data/external_candidates_20261021/bdg2/metadata.csv",
+      "bytes": 272024,
+      "sha256": "992d0b29f24f96ad4332bc4dbb534b7bdd7dd2689aad093f94e93068ecddca02"
+    },
+    "site_split": {
+      "path": "data/external_candidates_20261021/bdg2/prospective_site_building_split.json",
+      "sha256": "258a60006acecca85b26ca3d73714e9fd41aab206617507644cbfdc99b57e20f"
+    },
+    "monthly_indices": {
+      "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/monitor_indices_monthly24.npy",
+      "sha256": "993ab46b2cbef9acc18d290217351086ecd41fe3b7aca0e05b9119e95175d181"
+    }
+  },
+  "training": {
+    "max_updates": 24000,
+    "cosine_total_updates": 24000,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "minimum_learning_rate": 1e-05,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1,
+    "validation_every": 2400,
+    "extra_validation_steps": [
+      6000
+    ],
+    "monitor_per_building": 24,
+    "huber_delta": 1,
+    "raw_loss_weight": 0.5,
+    "raw_unit_scale_kwh": 76.84988095646813,
+    "device": "cuda",
+    "num_threads": 2,
+    "prediction_batch_size": 1024,
+    "log_scale_center": 4.354781191719648,
+    "log_scale_span": 1.6856094982686396
+  },
+  "method_objectives": {
+    "tide": "Matched 0.5 normalized + 0.5 fixed raw scale balanced Huber as Context patch"
+  },
+  "seeds": [
+    58,
+    59,
+    60
+  ],
+  "model": {
+    "name": "TiDE (BDG2)",
+    "history": 168,
+    "horizon": 24,
+    "clock_features": 7,
+    "feature_hidden": 64,
+    "feature_width": 4,
+    "dense_hidden": 256,
+    "encoder_blocks": 1,
+    "decoder_blocks": 1,
+    "decoder_width": 8,
+    "temporal_hidden": 64,
+    "dropout": 0.2,
+    "layer_norm": true,
+    "zero_residual_output": true
+  },
+  "methods": [
+    {
+      "id": "weekly_seasonal",
+      "label": "Weekly seasonal",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "seven_day_mean",
+      "label": "Seven-day mean",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "daily_seasonal",
+      "label": "Daily seasonal",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "persistence",
+      "label": "Persistence",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "ridge",
+      "label": "Ridge",
+      "run": "124",
+      "kind": "ridge",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "ridge_balanced",
+      "label": "Balanced Ridge",
+      "run": "124",
+      "kind": "ridge",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "affine_huber",
+      "label": "Affine Huber",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "lstm_huber",
+      "label": "LSTM",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "tcn_huber",
+      "label": "TCN",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "operator_huber",
+      "label": "Operator",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "fixed_clean",
+      "label": "FixedRead",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "context_huber",
+      "label": "Context patch",
+      "run": "130",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "fredf_context",
+      "label": "Context + FreDF",
+      "run": "130",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "tide",
+      "label": "TiDE (BDG2)",
+      "run": "135",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "sites_dev": [
+    "Bull",
+    "Cockatoo",
+    "Gator",
+    "Panther",
+    "Wolf"
+  ],
+  "sealed_sites": [
+    "Bobcat",
+    "Lamb",
+    "Peacock"
+  ],
+  "history": 168,
+  "horizons": [
+    6,
+    12,
+    24
+  ],
+  "scale_groups": {
+    "quantiles": [
+      0.3333333333333333,
+      0.6666666666666666
+    ],
+    "method": "linear",
+    "min_buildings": 20,
+    "min_sites": 2,
+    "labels": [
+      "Low",
+      "Medium",
+      "High"
+    ]
+  },
+  "planned_contrasts": [
+    [
+      "tide",
+      "context_huber"
+    ],
+    [
+      "tide",
+      "fredf_context"
+    ]
+  ],
+  "examples": {
+    "methods": [
+      "weekly_seasonal",
+      "ridge_balanced",
+      "context_huber",
+      "fredf_context",
+      "tide"
+    ],
+    "rule": "First eligible building ID per development site; lower chronological median for even counts"
+  },
+  "inference": {
+    "reload_size": 1024,
+    "batch_size": 128,
+    "warmups": 3,
+    "repeats": 9,
+    "scope": "prebuilt CPU windows to raw kWh CPU arrays"
+  },
+  "tolerances": {
+    "metric_atol": 1e-09,
+    "metric_rtol": 1e-12,
+    "ridge_reload_atol": 1e-05,
+    "ridge_reload_rtol": 1e-07
+  },
+  "rendering": {
+    "fallback_site_packages": null,
+    "matplotlib_version": "3.11.2"
+  },
+  "selection": {
+    "criterion": "full monitor dual score",
+    "absolute_improvement": 1e-08,
+    "all_three_seeds_lock_before_development": true
+  }
+}

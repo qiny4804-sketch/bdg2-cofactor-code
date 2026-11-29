@@ -1,0 +1,71 @@
+"""Loss variants over original hourly targets and complete-monitor scoring."""
+import math
+from collections import OrderedDict
+import numpy as np
+import torch
+from metrics import independent,prepare_groups
+
+_CACHE=OrderedDict()
+
+
+def balanced_huber(residual,target,history_scale,raw_unit_scale,weight=.5):
+    assert raw_unit_scale>0 and 0<=weight<=1
+    error=residual-target
+    normalized=torch.nn.functional.huber_loss(error,torch.zeros_like(error),delta=1.,reduction='mean')
+    raw_error=error*(history_scale[:,None]/float(raw_unit_scale))
+    raw=torch.nn.functional.huber_loss(raw_error,torch.zeros_like(raw_error),delta=1.,reduction='mean')
+    return (1-weight)*normalized+weight*raw,normalized,raw
+
+
+def training_loss(model, x, calendar, target, history_scale, config, method):
+    from distribution_loss import gaussian_crps
+    from models import NEW_METHODS, forward_model
+
+    sigma = None
+    if method in NEW_METHODS:
+        prediction, sigma = model.point_and_scale(x, calendar, detach_scale=method == "detached_crps")
+    else:
+        prediction = forward_model(model, x, calendar, history_scale)
+    raw_unit_scale = float(config["raw_unit_scale_kwh"])
+    raw_weight = float(config["raw_loss_weight"])
+    total, normalized, raw = balanced_huber(
+        prediction, target, history_scale, raw_unit_scale, raw_weight
+    )
+    if method not in (*NEW_METHODS, "fredf_context"):
+        return total, normalized, raw
+
+    error = prediction - target
+    ratio = history_scale[:, None] / raw_unit_scale
+    raw_error = error * ratio
+    norm_fft = torch.fft.fft(error, dim=-1, norm="ortho").abs().mean()
+    raw_fft = torch.fft.fft(raw_error, dim=-1, norm="ortho").abs().mean()
+    normalized = 0.5 * (normalized + norm_fft)
+    raw = 0.5 * (raw + raw_fft)
+    if sigma is not None:
+        score = gaussian_crps(error, sigma)
+        normalized = 0.75 * normalized + 0.25 * score.mean()
+        raw = 0.75 * raw + 0.25 * (score * ratio).mean()
+    return (1.0 - raw_weight) * normalized + raw_weight * raw, normalized, raw
+
+
+def cosine_lr(step,config):
+    total=int(config['cosine_total_updates']);assert 1<=step<=total
+    return float(config['minimum_learning_rate']+.5*(config['learning_rate']-config['minimum_learning_rate'])*
+                 (1+math.cos(math.pi*(step-1)/max(total-1,1))))
+
+
+def components(prediction,part):
+    assert prediction.shape==part['y'].shape and np.isfinite(prediction).all()
+    key=tuple(id(part[k]) for k in ('building_id','site_id','y','scale','baseline'))
+    if key not in _CACHE:
+        groups=prepare_groups(part)
+        anchor=independent(part['baseline'].astype(np.float32),part,groups)
+        assert anchor['normalized_rmse']>0 and anchor['kwh_rmse']>0
+        _CACHE[key]=(groups,anchor,tuple(part[k] for k in ('building_id','site_id','y','scale','baseline')))
+        if len(_CACHE)>4: _CACHE.popitem(last=False)
+    _CACHE.move_to_end(key);groups,anchor,_=_CACHE[key]
+    actual=independent(prediction,part,groups)
+    value=math.sqrt(actual['normalized_rmse']/anchor['normalized_rmse']*actual['kwh_rmse']/anchor['kwh_rmse'])
+    return dict(score=value,**actual,anchor_normalized_rmse=anchor['normalized_rmse'],anchor_kwh_rmse=anchor['kwh_rmse'])
+
+

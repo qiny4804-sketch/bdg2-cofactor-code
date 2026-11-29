@@ -1,0 +1,377 @@
+{
+  "experiment": "EXP138",
+  "copied_sources": [
+    {
+      "file": "artifact_audit.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/artifact_audit.py",
+      "sha256": "2501316f9a2a0d90d12fc24a13838ffe9364bdf1b5c562dd32e95c4c02f48fb0"
+    },
+    {
+      "file": "conditioning.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/conditioning.py",
+      "sha256": "a9b22e7df4d729f0e237152b777d8bd140eec33a1071b7bc685831d114af6bcf"
+    },
+    {
+      "file": "role_data.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/role_data.py",
+      "sha256": "6da90e6de1f7ea447424ab7f5886d1496269c388712621227d3b6fb46c46f797"
+    },
+    {
+      "file": "inference.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/inference.py",
+      "sha256": "a8fbbf7b61b8e8ecafe0a3a6a1e310f5ddd7033cc0032fd819f96b313007603d"
+    },
+    {
+      "file": "legacy_models.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/legacy_models.py",
+      "sha256": "5127b0cd423d01662b580f43c6d3e19e812df150350a71ee437f7839171f6298"
+    },
+    {
+      "file": "legacy_ablation_model.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/legacy_ablation_model.py",
+      "sha256": "1566bac9ed3f1148a246b2b1aa237def748a398be0e2c808a8b99c3a9f85d4f0"
+    },
+    {
+      "file": "legacy_metrics.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/legacy_metrics.py",
+      "sha256": "2b7884d484224146e237437cac6c77f1b9ae433ac8d673c96d2038e214e89a1b"
+    },
+    {
+      "file": "metrics.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/metrics.py",
+      "sha256": "77d31677e7192db9933702a4544ab8bb53c29f8797e6cd0cdbb9ae82f350984b"
+    },
+    {
+      "file": "reference_metrics.py",
+      "source": "experiments/exp134_bdg2_empirical_audit/reference_metrics.py",
+      "sha256": "5eecb7997d7398f85009cf454297eccd350ecb9557f1983505f4ab483a769e5f"
+    },
+    {
+      "file": "models.py",
+      "source": "experiments/exp135_bdg2_tide_baseline/models.py",
+      "sha256": "6b631d4aae39b5819b2c049f1556c5c24b8f15d7698f65d0787c50b1b0d94a18"
+    },
+    {
+      "file": "inputs.py",
+      "source": "experiments/exp136_bdg2_empirical_stability/inputs.py",
+      "sha256": "97fe3c1afc871f4a8678b395804b83d2ef8710a1ae2b48af0374610769352b51"
+    },
+    {
+      "file": "selection_analysis.py",
+      "source": "experiments/exp136_bdg2_empirical_stability/selection_analysis.py",
+      "sha256": "9c077269355c7036f042636d1fdee4bbae020723dd6ebb037d0c4a4b39b15487"
+    }
+  ],
+  "parents": {
+    "baseline": {
+      "delivery": "experiments/exp135_bdg2_tide_baseline/delivery/delivery_manifest.json",
+      "sha256": "5c3151398d7b2f0c267e0ee096c8efc36a291fb445c062aa1d250fb13978ad23",
+      "run_key": "run",
+      "run": {
+        "path": "experiments/exp135_bdg2_tide_baseline/results/tide_20261121_220752_929159",
+        "exit_code": 0,
+        "output_manifest_sha256": "8e297772ef6d91de9d3c13af8c4986355fb4dc72741dfc0607107461a3feb25e"
+      },
+      "verify": {
+        "path": "experiments/exp135_bdg2_tide_baseline/results/verify_20261121_221619_392224",
+        "exit_code": 0,
+        "output_manifest_sha256": "dbd22e000331a6d7aab7e4f92ba2fe030b62d845a122aedd1c7a31f0cc744d87"
+      }
+    },
+    "assignments": {
+      "delivery": "experiments/exp134_bdg2_empirical_audit/delivery/delivery_manifest.json",
+      "sha256": "9cc6bb1b98055baf10ac9c1d9d81706088121c64347849a4b9ee97c8c089e77f",
+      "run_key": "analysis",
+      "run": {
+        "path": "experiments/exp134_bdg2_empirical_audit/results/analysis_20261121_213943_387965",
+        "exitCode": 0,
+        "output_manifest_sha256": "45f177bac15e9b32d4a78a1ad1ce8a61b4c5a5d5e3b68e88caf306e6a92c71dc"
+      },
+      "verify": {
+        "path": "experiments/exp134_bdg2_empirical_audit/results/verify_20261121_214018_863025",
+        "exitCode": 0,
+        "output_manifest_sha256": "950ec9e2d3a0365518d826fa10b6a461409006750aa600ac4996046daeafb90b"
+      },
+      "audit": {
+        "path": "experiments/exp134_bdg2_empirical_audit/results/audit_20261121_213926_262624",
+        "exitCode": 0,
+        "output_manifest_sha256": "162e1f9154c1f642be93e580470f5ec9f8cb5ffafcade3c7355285b3a42a87eb"
+      }
+    }
+  },
+  "methods": [
+    {
+      "id": "weekly_seasonal",
+      "label": "Weekly seasonal",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "seven_day_mean",
+      "label": "Seven-day mean",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "daily_seasonal",
+      "label": "Daily seasonal",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "persistence",
+      "label": "Persistence",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "ridge",
+      "label": "Ridge",
+      "run": "124",
+      "kind": "ridge",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "ridge_balanced",
+      "label": "Balanced Ridge",
+      "run": "124",
+      "kind": "ridge",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "affine_huber",
+      "label": "Affine Huber",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "lstm_huber",
+      "label": "LSTM",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "tcn_huber",
+      "label": "TCN",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "operator_huber",
+      "label": "Operator",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "fixed_clean",
+      "label": "FixedRead",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "context_huber",
+      "label": "Context patch",
+      "run": "130",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "fredf_context",
+      "label": "Context + FreDF",
+      "run": "130",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "tide",
+      "label": "TiDE (BDG2)",
+      "run": "135",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "horizon": 24,
+  "reported_horizons": [
+    6,
+    12,
+    24
+  ],
+  "dev_sites": [
+    "Bull",
+    "Cockatoo",
+    "Gator",
+    "Panther",
+    "Wolf"
+  ],
+  "monitor_sites": [
+    "Bear",
+    "Eagle",
+    "Fox",
+    "Hog",
+    "Moose",
+    "Mouse",
+    "Rat",
+    "Robin",
+    "Shrew"
+  ],
+  "forbidden_sites": [
+    "Bobcat",
+    "Lamb",
+    "Peacock"
+  ],
+  "groups": {
+    "labels": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "cutoff_source": "EXP134 fit-only terciles",
+    "minimum_site_buildings": 10
+  },
+  "focus_method": "fredf_context",
+  "stability_anchor": "seven_day_mean",
+  "tolerance": {
+    "atol": 1e-09,
+    "rtol": 1e-12
+  },
+  "rendering": {
+    "fallback_site_packages": null,
+    "matplotlib_version": "3.11.2"
+  },
+  "prior_sensitivity": {
+    "path": "experiments/exp137_bdg2_scale_floor_audit/delivery/delivery_manifest.json",
+    "sha256": "bae176b8a0797d090a275bb043ddf11c36d91357d97026f27d3191df7476582f"
+  },
+  "inputs": {
+    "caches": {
+      "external_development": {
+        "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/data/external_development.npz",
+        "sha256": "100172cfa087c89e77b04e5379fe3a5cac3db7d93a7786268d335ec4b4611323",
+        "n_origins": 137695,
+        "n_buildings": 441,
+        "n_sites": 5,
+        "year": 2017,
+        "feature_sha256": "21ad86747cdc09a955f4cc94709e9e434da8087a206f5932799c519de7279f63",
+        "augmented_sha256": "7d026554f292b8c3585eaf2ed55e2199318da5980efa4ead7275e58fbdcda1d5"
+      }
+    },
+    "metadata": {
+      "path": "data/external_candidates_20261021/bdg2/metadata.csv",
+      "bytes": 272024,
+      "sha256": "992d0b29f24f96ad4332bc4dbb534b7bdd7dd2689aad093f94e93068ecddca02"
+    }
+  },
+  "sites_dev": [
+    "Bull",
+    "Cockatoo",
+    "Gator",
+    "Panther",
+    "Wolf"
+  ],
+  "sealed_sites": [
+    "Bobcat",
+    "Lamb",
+    "Peacock"
+  ],
+  "history": 168,
+  "horizons": [
+    6,
+    12,
+    24
+  ],
+  "tide": {
+    "name": "TiDE (BDG2)",
+    "history": 168,
+    "horizon": 24,
+    "clock_features": 7,
+    "feature_hidden": 64,
+    "feature_width": 4,
+    "dense_hidden": 256,
+    "encoder_blocks": 1,
+    "decoder_blocks": 1,
+    "decoder_width": 8,
+    "temporal_hidden": 64,
+    "dropout": 0.2,
+    "layer_norm": true,
+    "zero_residual_output": true
+  },
+  "prediction_batch_size": 1024,
+  "ridge_batch_size": 8192,
+  "tolerances": {
+    "metric_atol": 1e-09,
+    "metric_rtol": 1e-12,
+    "ridge_reload_atol": 1e-05,
+    "ridge_reload_rtol": 1e-07
+  },
+  "primary_evaluation": {
+    "focus": "fredf_context",
+    "matched_reference": "context_huber",
+    "linear_reference": "ridge_balanced",
+    "primary_metric": "kwh_rmse",
+    "normalized_floor_kwh": 1,
+    "normalized_role": "secondary",
+    "site_consistency": "at least 2 of 3 observed final sites",
+    "seed_consistency": "at least 2 of 3 matched seeds",
+    "selection_source": "EXP135 full monitor",
+    "roles_approved_here": [
+      "external_development"
+    ]
+  }
+}

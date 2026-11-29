@@ -1,0 +1,59 @@
+{
+  "archive": "data/cofactor_drammen_v3/Cofactor_Drammen_Buildings_45_v3.zip",
+  "archive_sha256": "20b6795f859ff62ccd39a2af12078423535223e5cfa285d960364b3f20952a11",
+  "official_md5": "13640361f6fcb2bf428dfad3cfa60888",
+  "source_run": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205",
+  "source_output_sha256": "84b3356e116f93ee1f08f6997f9577ce3c61d56ce6e9b61de329c3d3e5f8cbfd",
+  "source_lock_sha256": "8e0e092dc9dca35ccc49266d31681f71819b7f4a1c6fa7dbd45bffb316977531",
+  "fit_audit": "experiments/exp134_bdg2_empirical_audit/results/audit_20261121_213926_262624/comparability.json",
+  "fit_audit_sha256": "15cd8582537da9d6146c951f2c54dfca02c62b158b2e8b24d3738da02a763742",
+  "year": 2021,
+  "origin_hours": [
+    0,
+    6,
+    12,
+    18
+  ],
+  "primary_issue": 0,
+  "min_annual_valid": 0.9,
+  "min_annual_positive": 0.05,
+  "min_origins_per_issue": 60,
+  "min_meter_assets": 20,
+  "methods": [
+    "weekly_seasonal",
+    "seven_day_mean",
+    "daily_seasonal",
+    "persistence",
+    "ridge_balanced",
+    "tcn_huber",
+    "fixed_clean",
+    "context_huber",
+    "fredf_context"
+  ],
+  "source_files": {
+    "legacy_models.py": {
+      "source": "experiments/exp139_bdg2_sealed_final/legacy_models.py",
+      "sha256": "5127b0cd423d01662b580f43c6d3e19e812df150350a71ee437f7839171f6298"
+    },
+    "legacy_ablation_model.py": {
+      "source": "experiments/exp139_bdg2_sealed_final/legacy_ablation_model.py",
+      "sha256": "1566bac9ed3f1148a246b2b1aa237def748a398be0e2c808a8b99c3a9f85d4f0"
+    },
+    "inference.py": {
+      "source": "experiments/exp139_bdg2_sealed_final/inference.py",
+      "sha256": "a8fbbf7b61b8e8ecafe0a3a6a1e310f5ddd7033cc0032fd819f96b313007603d"
+    },
+    "role_data.py": {
+      "source": "experiments/exp139_bdg2_sealed_final/role_data.py",
+      "sha256": "6da90e6de1f7ea447424ab7f5886d1496269c388712621227d3b6fb46c46f797"
+    },
+    "conditioning.py": {
+      "source": "experiments/exp139_bdg2_sealed_final/conditioning.py",
+      "sha256": "a9b22e7df4d729f0e237152b777d8bd140eec33a1071b7bc685831d114af6bcf"
+    },
+    "artifact_audit.py": {
+      "source": "experiments/exp139_bdg2_sealed_final/artifact_audit.py",
+      "sha256": "2501316f9a2a0d90d12fc24a13838ffe9364bdf1b5c562dd32e95c4c02f48fb0"
+    }
+  }
+}

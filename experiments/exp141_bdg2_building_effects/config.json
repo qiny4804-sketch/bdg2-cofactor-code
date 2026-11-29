@@ -1,0 +1,59 @@
+{
+    "archive":  "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205",
+    "inputs":  {
+                   "output_manifest.json":  "84b3356e116f93ee1f08f6997f9577ce3c61d56ce6e9b61de329c3d3e5f8cbfd",
+                   "final_input_manifest.json":  "75cfaf493387f4495d0bc5e4c3ed116bf756bedf203de30f1249a166926f8940",
+                   "forecast_manifest.json":  "0e925c8ab96883835aa850c1dfc2e7a5b9f9bb25e77a2d03cb26dc555274eaaa",
+                   "selection_lock.json":  "8e0e092dc9dca35ccc49266d31681f71819b7f4a1c6fa7dbd45bffb316977531",
+                   "population.csv":  "d4377c5c7c0b5033a021139ee835d0473eb1cabd45a7e05e86eaaaadad57d011",
+                   "building_eligibility.csv":  "7d316caa5ec1855db9fcb3245a17e756b558cf97d5dca6d8cbd7406dab5e20bc",
+                   "building_contributions.csv":  "5fcc8d2000fde223dbcaf3ec2680f2cd9c9bda57a4f8c3d3a1ecc38f4f9e4e8b",
+                   "site_metrics.csv":  "4b3038199900c41cbfbfbe644a83de61cde84a8d4bfafc071ffaf8d2915dd39c",
+                   "case_metrics.csv":  "94c1390388d0e7aa798c939c83407a914b2391847b21bcd836b1d00c9abd41d1",
+                   "admitted_final_windows.npz":  "2dd10bb6aa756a0c368a2eb39733468e9235c8770cfcee90d57ef7b77dc6738f",
+                   "predictions/context_huber_seed58_budget24000.npy":  "acdea684d8765335874e3c21bcb7807510ac53ab8b5c8855ce2b8c563880e7c9",
+                   "predictions/context_huber_seed59_budget24000.npy":  "1439ab93305518972dcf90ceb4a92d4e89c2d5a5d824f0d02e4f512036eb9677",
+                   "predictions/context_huber_seed60_budget24000.npy":  "f0a25d055a35778d832608bc339261c404bb23b00d0ef7eb35b484eeb1525632",
+                   "predictions/fredf_context_seed58_budget24000.npy":  "6665e172be7da903004a86d4665571418721e5f2b51a058e235a7d26769a713e",
+                   "predictions/fredf_context_seed59_budget24000.npy":  "749b00a077797791fa65bd30cfe59cf686d571de1cb9305eb3ed0de2a4ce7e1c",
+                   "predictions/fredf_context_seed60_budget24000.npy":  "4d00dbf5c1f4668dc18a9af2781f06a968860d0cb9d08dc98557d0efbff241a7"
+               },
+    "seeds":  [
+                  58,
+                  59,
+                  60
+              ],
+    "sites":  {
+                  "Bobcat":  [
+                                 2,
+                                 606
+                             ],
+                  "Lamb":  [
+                               144,
+                               51408
+                           ],
+                  "Peacock":  [
+                                  36,
+                                  12217
+                              ]
+              },
+    "horizon":  24,
+    "equality_atol":  1E-12,
+    "metric_atol":  1E-09,
+    "metric_rtol":  1E-12,
+    "top_k":  [
+                  1,
+                  5,
+                  10,
+                  20
+              ],
+    "quantiles":  [
+                      0,
+                      0.1,
+                      0.25,
+                      0.5,
+                      0.75,
+                      0.9,
+                      1
+                  ]
+}

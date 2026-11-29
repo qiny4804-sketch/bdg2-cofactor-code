@@ -1,0 +1,48 @@
+{
+  "archive": "data/cofactor_drammen_v3/Cofactor_Drammen_Buildings_45_v3.zip",
+  "archive_sha256": "20b6795f859ff62ccd39a2af12078423535223e5cfa285d960364b3f20952a11",
+  "official_md5": "13640361f6fcb2bf428dfad3cfa60888",
+  "source_run": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205",
+  "source_output_sha256": "84b3356e116f93ee1f08f6997f9577ce3c61d56ce6e9b61de329c3d3e5f8cbfd",
+  "source_lock_sha256": "8e0e092dc9dca35ccc49266d31681f71819b7f4a1c6fa7dbd45bffb316977531",
+  "fit_audit": "experiments/exp134_bdg2_empirical_audit/results/audit_20261121_213926_262624/comparability.json",
+  "fit_audit_sha256": "15cd8582537da9d6146c951f2c54dfca02c62b158b2e8b24d3738da02a763742",
+  "origin_hours": [
+    0,
+    6,
+    12,
+    18
+  ],
+  "primary_issue": 0,
+  "min_annual_valid": 0.9,
+  "min_annual_positive": 0.05,
+  "min_origins_per_issue": 60,
+  "min_meter_assets": 20,
+  "methods": [
+    "weekly_seasonal",
+    "seven_day_mean",
+    "daily_seasonal",
+    "persistence",
+    "ridge_balanced",
+    "tcn_huber",
+    "fixed_clean",
+    "context_huber",
+    "fredf_context"
+  ],
+  "experiment": "EXP143",
+  "years": [
+    2019,
+    2020
+  ],
+  "policy": {
+    "lookback_days": 28,
+    "refresh_days": 7,
+    "min_completed_days": 14,
+    "fallback_method": "seven_day_mean",
+    "epoch_anchor_day": 4
+  },
+  "benchmark": "fixed_clean",
+  "source_choice": "fredf_context",
+  "exp142_source_sha256": "277e13a5a72cdcdec86e7ff98841be7e832460757640156313d767e2c86331a1",
+  "exp142_output_sha256": "f408e9d2e8848c36b83d2e4d6d87b676d3197e57f4e0d8c36b51d86df192e9c9"
+}

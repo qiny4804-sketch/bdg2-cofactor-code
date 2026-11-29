@@ -1,0 +1,298 @@
+{
+  "experiment": "EXP136",
+  "copied_sources": [
+    {
+      "file": "artifact_audit.py",
+      "source": "experiments/exp135_bdg2_tide_baseline/artifact_audit.py",
+      "sha256": "2501316f9a2a0d90d12fc24a13838ffe9364bdf1b5c562dd32e95c4c02f48fb0"
+    },
+    {
+      "file": "selection_analysis.py",
+      "source": "experiments/exp135_bdg2_tide_baseline/selection_analysis.py",
+      "sha256": "9c077269355c7036f042636d1fdee4bbae020723dd6ebb037d0c4a4b39b15487"
+    }
+  ],
+  "parents": {
+    "baseline": {
+      "delivery": "experiments/exp135_bdg2_tide_baseline/delivery/delivery_manifest.json",
+      "sha256": "5c3151398d7b2f0c267e0ee096c8efc36a291fb445c062aa1d250fb13978ad23",
+      "run_key": "run",
+      "run": {
+        "path": "experiments/exp135_bdg2_tide_baseline/results/tide_20261121_220752_929159",
+        "exit_code": 0,
+        "output_manifest_sha256": "8e297772ef6d91de9d3c13af8c4986355fb4dc72741dfc0607107461a3feb25e"
+      },
+      "verify": {
+        "path": "experiments/exp135_bdg2_tide_baseline/results/verify_20261121_221619_392224",
+        "exit_code": 0,
+        "output_manifest_sha256": "dbd22e000331a6d7aab7e4f92ba2fe030b62d845a122aedd1c7a31f0cc744d87"
+      }
+    },
+    "assignments": {
+      "delivery": "experiments/exp134_bdg2_empirical_audit/delivery/delivery_manifest.json",
+      "sha256": "9cc6bb1b98055baf10ac9c1d9d81706088121c64347849a4b9ee97c8c089e77f",
+      "run_key": "analysis",
+      "run": {
+        "path": "experiments/exp134_bdg2_empirical_audit/results/analysis_20261121_213943_387965",
+        "exitCode": 0,
+        "output_manifest_sha256": "45f177bac15e9b32d4a78a1ad1ce8a61b4c5a5d5e3b68e88caf306e6a92c71dc"
+      },
+      "verify": {
+        "path": "experiments/exp134_bdg2_empirical_audit/results/verify_20261121_214018_863025",
+        "exitCode": 0,
+        "output_manifest_sha256": "950ec9e2d3a0365518d826fa10b6a461409006750aa600ac4996046daeafb90b"
+      },
+      "audit": {
+        "path": "experiments/exp134_bdg2_empirical_audit/results/audit_20261121_213926_262624",
+        "exitCode": 0,
+        "output_manifest_sha256": "162e1f9154c1f642be93e580470f5ec9f8cb5ffafcade3c7355285b3a42a87eb"
+      }
+    }
+  },
+  "methods": [
+    {
+      "id": "weekly_seasonal",
+      "label": "Weekly seasonal",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "seven_day_mean",
+      "label": "Seven-day mean",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "daily_seasonal",
+      "label": "Daily seasonal",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "persistence",
+      "label": "Persistence",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "ridge",
+      "label": "Ridge",
+      "run": "124",
+      "kind": "ridge",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "ridge_balanced",
+      "label": "Balanced Ridge",
+      "run": "124",
+      "kind": "ridge",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "affine_huber",
+      "label": "Affine Huber",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "lstm_huber",
+      "label": "LSTM",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "tcn_huber",
+      "label": "TCN",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "operator_huber",
+      "label": "Operator",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "fixed_clean",
+      "label": "FixedRead",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "context_huber",
+      "label": "Context patch",
+      "run": "130",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "fredf_context",
+      "label": "Context + FreDF",
+      "run": "130",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "tide",
+      "label": "TiDE (BDG2)",
+      "run": "135",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "horizon": 24,
+  "reported_horizons": [
+    6,
+    12,
+    24
+  ],
+  "dev_sites": [
+    "Bull",
+    "Cockatoo",
+    "Gator",
+    "Panther",
+    "Wolf"
+  ],
+  "monitor_sites": [
+    "Bear",
+    "Eagle",
+    "Fox",
+    "Hog",
+    "Moose",
+    "Mouse",
+    "Rat",
+    "Robin",
+    "Shrew"
+  ],
+  "forbidden_sites": [
+    "Bobcat",
+    "Lamb",
+    "Peacock"
+  ],
+  "primary_omissions": [
+    0,
+    1
+  ],
+  "secondary_omissions": [
+    2
+  ],
+  "groups": {
+    "labels": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "cutoff_source": "EXP134 fit-only terciles",
+    "minimum_site_buildings": 10
+  },
+  "contrasts": [
+    {
+      "id": "context_ridge",
+      "candidate": "context_huber",
+      "reference": "ridge_balanced",
+      "paired_seeds": []
+    },
+    {
+      "id": "fredf_context",
+      "candidate": "fredf_context",
+      "reference": "context_huber",
+      "paired_seeds": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "tide_context",
+      "candidate": "tide",
+      "reference": "context_huber",
+      "paired_seeds": [
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "focus_method": "fredf_context",
+  "stability_anchor": "seven_day_mean",
+  "tolerance": {
+    "atol": 1e-09,
+    "rtol": 1e-12
+  },
+  "rendering": {
+    "fallback_site_packages": null,
+    "matplotlib_version": "3.11.2"
+  },
+  "window_diagnostic": {
+    "cache": {
+      "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/data/external_development.npz",
+      "sha256": "100172cfa087c89e77b04e5379fe3a5cac3db7d93a7786268d335ec4b4611323",
+      "n_origins": 137695,
+      "n_buildings": 441,
+      "n_sites": 5,
+      "year": 2017,
+      "feature_sha256": "21ad86747cdc09a955f4cc94709e9e434da8087a206f5932799c519de7279f63",
+      "augmented_sha256": "7d026554f292b8c3585eaf2ed55e2199318da5980efa4ead7275e58fbdcda1d5"
+    },
+    "focus": "Highest weighted 24 h normalized-RMSE building of the frozen Context + FreDF comparison, for diagnostics only",
+    "predictions_receipt": "EXP134 analysis_checks.json",
+    "primary_rows_retained": true
+  }
+}

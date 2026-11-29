@@ -1,0 +1,589 @@
+{
+  "inputs": {
+    "experiments/exp139_bdg2_sealed_final/delivery/delivery_manifest.json": "2c5fd5b18e384ed3511a22971286795df3c9f2102b9c9b16d0a5060d6bbe346b",
+    "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/output_manifest.json": "84b3356e116f93ee1f08f6997f9577ce3c61d56ce6e9b61de329c3d3e5f8cbfd",
+    "experiments/exp139_bdg2_sealed_final/results/verify_20261122_023251_986305/output_manifest.json": "8eaecf73d22f03f3c1dda15d13da42807d981fe749942e83cb88374c44d62942",
+    "experiments/exp135_bdg2_tide_baseline/results/tide_20261121_220752_929159/output_manifest.json": "8e297772ef6d91de9d3c13af8c4986355fb4dc72741dfc0607107461a3feb25e",
+    "experiments/exp134_bdg2_empirical_audit/results/analysis_20261121_213943_387965/output_manifest.json": "45f177bac15e9b32d4a78a1ad1ce8a61b4c5a5d5e3b68e88caf306e6a92c71dc",
+    "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/forecast_manifest.json": "0e925c8ab96883835aa850c1dfc2e7a5b9f9bb25e77a2d03cb26dc555274eaaa",
+    "experiments/exp135_bdg2_tide_baseline/results/tide_20261121_220752_929159/prediction_checks.json": "3f35a5eb484108f95518e185e202780bad5ac81138f746ae4c62fa7f465d8e41",
+    "experiments/exp134_bdg2_empirical_audit/results/analysis_20261121_213943_387965/analysis_checks.json": "8fe31f4a3077b79945e73ca920a6ef3f18f5ff8f52ba96aecd4aff4726275d4b"
+  },
+  "development": {
+    "cache": {
+      "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/data/external_development.npz",
+      "sha256": "100172cfa087c89e77b04e5379fe3a5cac3db7d93a7786268d335ec4b4611323"
+    },
+    "sites": [
+      "Bull",
+      "Cockatoo",
+      "Gator",
+      "Panther",
+      "Wolf"
+    ],
+    "metrics": {
+      "path": "experiments/exp135_bdg2_tide_baseline/results/tide_20261121_220752_929159/external_development_per_case.csv",
+      "sha256": "160efa02c5983477b343d05b5855f4af12ede91b7574b54ec212e050e978957f"
+    },
+    "cases": [
+      {
+        "case_id": "weekly_seasonal_seedNone_budget0",
+        "method": "weekly_seasonal",
+        "seed": null,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/weekly_seasonal_seedNone_budget0.npy",
+        "sha256": "68c056ef75aa2303f8369dcaefe40f3507c3d4d1d9c562417e1c15d597aa7c0c"
+      },
+      {
+        "case_id": "seven_day_mean_seedNone_budget0",
+        "method": "seven_day_mean",
+        "seed": null,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/seven_day_mean_seedNone_budget0.npy",
+        "sha256": "e8e090f5a26585cdfa6cacca6bc25890b29626e96df99a0b4acf439d096a3a45"
+      },
+      {
+        "case_id": "daily_seasonal_seedNone_budget0",
+        "method": "daily_seasonal",
+        "seed": null,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/daily_seasonal_seedNone_budget0.npy",
+        "sha256": "fa1601a30dedc0b948c27baa3101c6f973e9547594b81ffa94fd1117ff4b8399"
+      },
+      {
+        "case_id": "persistence_seedNone_budget0",
+        "method": "persistence",
+        "seed": null,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/persistence_seedNone_budget0.npy",
+        "sha256": "edbe7e358ef3edbda9b6c98d36ca5cc9d919c0f7647d5d88afffeac27a90ea4b"
+      },
+      {
+        "case_id": "ridge_seed52_budget24000",
+        "method": "ridge",
+        "seed": 52,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/ridge_seed52_budget24000.npy",
+        "sha256": "331513f8ecbd366f9e3cdca7aa793e27f7f78ece4a44daa77e9da28ef166d80c"
+      },
+      {
+        "case_id": "ridge_seed53_budget24000",
+        "method": "ridge",
+        "seed": 53,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/ridge_seed53_budget24000.npy",
+        "sha256": "3233facf18093754ccbc42206244739efc2368a120f9075a523e42964471e7e8"
+      },
+      {
+        "case_id": "ridge_seed54_budget24000",
+        "method": "ridge",
+        "seed": 54,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/ridge_seed54_budget24000.npy",
+        "sha256": "038c1fe780084cad6b9c11232623f2886850c8569a78c47bccf4973c21806ef5"
+      },
+      {
+        "case_id": "ridge_balanced_seed52_budget24000",
+        "method": "ridge_balanced",
+        "seed": 52,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/ridge_balanced_seed52_budget24000.npy",
+        "sha256": "3b5621e72cd69b19024edfba44174c042a6fa4fe8000f44022c1afe87d408ed0"
+      },
+      {
+        "case_id": "ridge_balanced_seed53_budget24000",
+        "method": "ridge_balanced",
+        "seed": 53,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/ridge_balanced_seed53_budget24000.npy",
+        "sha256": "664a70e8a8bcf4c85978dc32c7c2fd20e451b624ac1e74a457ef5dc4e5ab6ca1"
+      },
+      {
+        "case_id": "ridge_balanced_seed54_budget24000",
+        "method": "ridge_balanced",
+        "seed": 54,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/ridge_balanced_seed54_budget24000.npy",
+        "sha256": "732807d03b05ac0e621f20f815eed02ce7bd853dcc4e88d844992647060dc1c6"
+      },
+      {
+        "case_id": "affine_huber_seed52_budget24000",
+        "method": "affine_huber",
+        "seed": 52,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/affine_huber_seed52_budget24000.npy",
+        "sha256": "7c2a1b12a2e511a30d2161786222895de6b76d0254c50edaa31b47a201350f74"
+      },
+      {
+        "case_id": "affine_huber_seed53_budget24000",
+        "method": "affine_huber",
+        "seed": 53,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/affine_huber_seed53_budget24000.npy",
+        "sha256": "86c832d762fbc6d0e3819ff831b0b725dda39c74146460ad8e8200bac5e8db7b"
+      },
+      {
+        "case_id": "affine_huber_seed54_budget24000",
+        "method": "affine_huber",
+        "seed": 54,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/affine_huber_seed54_budget24000.npy",
+        "sha256": "d1dcbe55b18c804b7149d9856208f1b2595ce90674293b0203fa96d8c6bf2e9d"
+      },
+      {
+        "case_id": "lstm_huber_seed52_budget24000",
+        "method": "lstm_huber",
+        "seed": 52,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/lstm_huber_seed52_budget24000.npy",
+        "sha256": "54b782252da9e69ca1008255838482597c9ceee75a4288f12cb6c4baba331dd8"
+      },
+      {
+        "case_id": "lstm_huber_seed53_budget24000",
+        "method": "lstm_huber",
+        "seed": 53,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/lstm_huber_seed53_budget24000.npy",
+        "sha256": "50f5cd954dcf6182b8ffcb3cfc5e2f46b9c0e5d30fd639a1e70ba9602cbb8719"
+      },
+      {
+        "case_id": "lstm_huber_seed54_budget24000",
+        "method": "lstm_huber",
+        "seed": 54,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/lstm_huber_seed54_budget24000.npy",
+        "sha256": "b0d70a76eddaea9fffad1cc493a9426473f2098aa83951d45a71f48c7225c42b"
+      },
+      {
+        "case_id": "tcn_huber_seed52_budget24000",
+        "method": "tcn_huber",
+        "seed": 52,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/tcn_huber_seed52_budget24000.npy",
+        "sha256": "a6524b6b7f6e9c58af785291219729519e0130c1db31cefefe8b21fe076f9a02"
+      },
+      {
+        "case_id": "tcn_huber_seed53_budget24000",
+        "method": "tcn_huber",
+        "seed": 53,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/tcn_huber_seed53_budget24000.npy",
+        "sha256": "fa0252abece8ecf8fcf036fb4f2acd2e6fd806031a193fc975bc15b402898a9a"
+      },
+      {
+        "case_id": "tcn_huber_seed54_budget24000",
+        "method": "tcn_huber",
+        "seed": 54,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/tcn_huber_seed54_budget24000.npy",
+        "sha256": "7a11ce4d27edf9c681818944087e4f44b3e25ee9f43266fe02d27e552df16326"
+      },
+      {
+        "case_id": "operator_huber_seed52_budget24000",
+        "method": "operator_huber",
+        "seed": 52,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/operator_huber_seed52_budget24000.npy",
+        "sha256": "36ab6c087d1f07821d692334cf4eb5b9b16ac0e385ea3be253422df2e1cebcf4"
+      },
+      {
+        "case_id": "operator_huber_seed53_budget24000",
+        "method": "operator_huber",
+        "seed": 53,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/operator_huber_seed53_budget24000.npy",
+        "sha256": "3415571c7deb88d23571477e8d78c37049a669a4e11ea68c0fd68bd0e29b283e"
+      },
+      {
+        "case_id": "operator_huber_seed54_budget24000",
+        "method": "operator_huber",
+        "seed": 54,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/operator_huber_seed54_budget24000.npy",
+        "sha256": "7adee4bbe98d6a1aa99f7e338fe08451e929659487e23100c67cc3e6bbb94b24"
+      },
+      {
+        "case_id": "fixed_clean_seed52_budget24000",
+        "method": "fixed_clean",
+        "seed": 52,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/fixed_clean_seed52_budget24000.npy",
+        "sha256": "74f2b1c903608c99c2c6df2b50e319b3f71f3d66e71477753ed5c53937660547"
+      },
+      {
+        "case_id": "fixed_clean_seed53_budget24000",
+        "method": "fixed_clean",
+        "seed": 53,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/fixed_clean_seed53_budget24000.npy",
+        "sha256": "bfb373b3a49248dab8f2f107e3527605b08c45a16b237f94133e8e4e4054f1bc"
+      },
+      {
+        "case_id": "fixed_clean_seed54_budget24000",
+        "method": "fixed_clean",
+        "seed": 54,
+        "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060/predictions/external_development/fixed_clean_seed54_budget24000.npy",
+        "sha256": "5ac98255420585bc330f4f8d7b22c57fb0a696041aa06b5b25dbbf1bd5fde30f"
+      },
+      {
+        "case_id": "context_huber_seed58_budget24000",
+        "method": "context_huber",
+        "seed": 58,
+        "path": "experiments/exp130_bdg2_detached_crps_confirmation/results/detached_crps_confirmation_20261120_151426_213670/predictions/external_development/context_huber_seed58_budget24000.npy",
+        "sha256": "b14505862f4e5dd85075cf63289c394ace8551ae98836692f322df78e333751a"
+      },
+      {
+        "case_id": "context_huber_seed59_budget24000",
+        "method": "context_huber",
+        "seed": 59,
+        "path": "experiments/exp130_bdg2_detached_crps_confirmation/results/detached_crps_confirmation_20261120_151426_213670/predictions/external_development/context_huber_seed59_budget24000.npy",
+        "sha256": "5a41902a763b80e7065c032648820a01285ff596880bc5a2ca6e4d2af4f7d07c"
+      },
+      {
+        "case_id": "context_huber_seed60_budget24000",
+        "method": "context_huber",
+        "seed": 60,
+        "path": "experiments/exp130_bdg2_detached_crps_confirmation/results/detached_crps_confirmation_20261120_151426_213670/predictions/external_development/context_huber_seed60_budget24000.npy",
+        "sha256": "9071119c3ff14104c383b5e0614929b37a68179f14a28b522ed0a2abb5b49ef5"
+      },
+      {
+        "case_id": "fredf_context_seed58_budget24000",
+        "method": "fredf_context",
+        "seed": 58,
+        "path": "experiments/exp130_bdg2_detached_crps_confirmation/results/detached_crps_confirmation_20261120_151426_213670/predictions/external_development/fredf_context_seed58_budget24000.npy",
+        "sha256": "ae6906091d51cfa74e0e6f4b68fcfdbcb832f38e0b8576ca2053ee49dc704908"
+      },
+      {
+        "case_id": "fredf_context_seed59_budget24000",
+        "method": "fredf_context",
+        "seed": 59,
+        "path": "experiments/exp130_bdg2_detached_crps_confirmation/results/detached_crps_confirmation_20261120_151426_213670/predictions/external_development/fredf_context_seed59_budget24000.npy",
+        "sha256": "e504cca4e626694f9fa66f7afd427f8b3d8953ef6e428db2d8ff0027318b122b"
+      },
+      {
+        "case_id": "fredf_context_seed60_budget24000",
+        "method": "fredf_context",
+        "seed": 60,
+        "path": "experiments/exp130_bdg2_detached_crps_confirmation/results/detached_crps_confirmation_20261120_151426_213670/predictions/external_development/fredf_context_seed60_budget24000.npy",
+        "sha256": "b1e95747d4aee52f4b93790877140dbb98e09e40f88a04043d8738e2856c8ef7"
+      },
+      {
+        "case_id": "tide_seed58_budget24000",
+        "method": "tide",
+        "seed": 58,
+        "path": "experiments/exp135_bdg2_tide_baseline/results/tide_20261121_220752_929159/predictions/external_development_tide_seed58_budget24000.npy",
+        "sha256": "0aeccf17710f2644471612f6e86541237d7372b342989040b157807cedb85e0b"
+      },
+      {
+        "case_id": "tide_seed59_budget24000",
+        "method": "tide",
+        "seed": 59,
+        "path": "experiments/exp135_bdg2_tide_baseline/results/tide_20261121_220752_929159/predictions/external_development_tide_seed59_budget24000.npy",
+        "sha256": "bb6f672955cea2dfdfe9a85ceef422be737e586e995694134d498b2773598d1d"
+      },
+      {
+        "case_id": "tide_seed60_budget24000",
+        "method": "tide",
+        "seed": 60,
+        "path": "experiments/exp135_bdg2_tide_baseline/results/tide_20261121_220752_929159/predictions/external_development_tide_seed60_budget24000.npy",
+        "sha256": "7f64bd333648c6c44fe468fb35ad30f9e4d406bc6a3229739572f730757852d2"
+      }
+    ]
+  },
+  "final": {
+    "population": {
+      "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/population.csv",
+      "sha256": "d4377c5c7c0b5033a021139ee835d0473eb1cabd45a7e05e86eaaaadad57d011"
+    },
+    "eligibility": {
+      "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/building_eligibility.csv",
+      "sha256": "7d316caa5ec1855db9fcb3245a17e756b558cf97d5dca6d8cbd7406dab5e20bc"
+    },
+    "metrics": {
+      "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/site_metrics.csv",
+      "sha256": "4b3038199900c41cbfbfbe644a83de61cde84a8d4bfafc071ffaf8d2915dd39c"
+    },
+    "cases": [
+      {
+        "case_id": "weekly_seasonal_seedNone_budget0",
+        "method": "weekly_seasonal",
+        "seed": null,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/weekly_seasonal_seedNone_budget0.npy",
+        "sha256": "5728a0cfe7febbb660c760fd60724117fa812b136ccf05ea2ba3a4e5edc03887"
+      },
+      {
+        "case_id": "seven_day_mean_seedNone_budget0",
+        "method": "seven_day_mean",
+        "seed": null,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/seven_day_mean_seedNone_budget0.npy",
+        "sha256": "b7779ebffdb36f1e71c8e8eba56ccc1b7b6a0ee6eef4f2744fec67129e468f1b"
+      },
+      {
+        "case_id": "daily_seasonal_seedNone_budget0",
+        "method": "daily_seasonal",
+        "seed": null,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/daily_seasonal_seedNone_budget0.npy",
+        "sha256": "b0e7df833e46f001620df1fa5d5fdbe118623add5856668c1d9d423e780dbe5e"
+      },
+      {
+        "case_id": "persistence_seedNone_budget0",
+        "method": "persistence",
+        "seed": null,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/persistence_seedNone_budget0.npy",
+        "sha256": "400a76a8fbab67f9622d8209cb1274ad1c961c49a7b64f52a05e88d23551117e"
+      },
+      {
+        "case_id": "ridge_seed52_budget24000",
+        "method": "ridge",
+        "seed": 52,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/ridge_seed52_budget24000.npy",
+        "sha256": "4fabfde5fc63086b94afec16096f0098d8fee83a1d9970176f56b07a4184e38d"
+      },
+      {
+        "case_id": "ridge_seed53_budget24000",
+        "method": "ridge",
+        "seed": 53,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/ridge_seed53_budget24000.npy",
+        "sha256": "6b86ffa4762614cb55f77f1af0ff4725d7fd535e3feb2dcd05c4b8cfec357d2b"
+      },
+      {
+        "case_id": "ridge_seed54_budget24000",
+        "method": "ridge",
+        "seed": 54,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/ridge_seed54_budget24000.npy",
+        "sha256": "1c5fb79208b96cb622277004d72e89f1fee57a2218ef9f3592a80d74f55f9819"
+      },
+      {
+        "case_id": "ridge_balanced_seed52_budget24000",
+        "method": "ridge_balanced",
+        "seed": 52,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/ridge_balanced_seed52_budget24000.npy",
+        "sha256": "7d6ef4deb20405774353d59ac65cf96ab67904564d896f6f5b78581d0e81a5fa"
+      },
+      {
+        "case_id": "ridge_balanced_seed53_budget24000",
+        "method": "ridge_balanced",
+        "seed": 53,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/ridge_balanced_seed53_budget24000.npy",
+        "sha256": "7ce4c24d31db2f1d92cc57790abd55ecdd507e8cab663ed529e03d4c58be7ef1"
+      },
+      {
+        "case_id": "ridge_balanced_seed54_budget24000",
+        "method": "ridge_balanced",
+        "seed": 54,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/ridge_balanced_seed54_budget24000.npy",
+        "sha256": "52a110f6b8172b46182c14b7b7deb5b5af9e8cd3e33a0c4aceceb05382554500"
+      },
+      {
+        "case_id": "affine_huber_seed52_budget24000",
+        "method": "affine_huber",
+        "seed": 52,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/affine_huber_seed52_budget24000.npy",
+        "sha256": "315f4e2c9599d8f99e39a6cc6cc949572e68d86c171c53d4bececdf63cae0585"
+      },
+      {
+        "case_id": "affine_huber_seed53_budget24000",
+        "method": "affine_huber",
+        "seed": 53,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/affine_huber_seed53_budget24000.npy",
+        "sha256": "5bf9502ca948bd2c476db6fa92ca3ea6f1b34c1f945dfd0c48b3643595831bf2"
+      },
+      {
+        "case_id": "affine_huber_seed54_budget24000",
+        "method": "affine_huber",
+        "seed": 54,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/affine_huber_seed54_budget24000.npy",
+        "sha256": "251c0b0a5c7cea30590e7e8936f42feae306934da43afdbeb6d18ced312b3581"
+      },
+      {
+        "case_id": "lstm_huber_seed52_budget24000",
+        "method": "lstm_huber",
+        "seed": 52,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/lstm_huber_seed52_budget24000.npy",
+        "sha256": "3c6474ad3e927f24e677f1ab93976473fa62a8181fc0e69720afe7591acd166f"
+      },
+      {
+        "case_id": "lstm_huber_seed53_budget24000",
+        "method": "lstm_huber",
+        "seed": 53,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/lstm_huber_seed53_budget24000.npy",
+        "sha256": "4250669b7d2ebb9c958570f479ec89c1415a5509cc6c9263797abbc7b7918676"
+      },
+      {
+        "case_id": "lstm_huber_seed54_budget24000",
+        "method": "lstm_huber",
+        "seed": 54,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/lstm_huber_seed54_budget24000.npy",
+        "sha256": "e196d3c2ee76dce8e8d8f7fe48c5d8da65da26761e83a45a2a43529c473c60a6"
+      },
+      {
+        "case_id": "tcn_huber_seed52_budget24000",
+        "method": "tcn_huber",
+        "seed": 52,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/tcn_huber_seed52_budget24000.npy",
+        "sha256": "c0932023b37391088ae9c9c49fd972069d3c50740ba4b0d0f97d6c979a511494"
+      },
+      {
+        "case_id": "tcn_huber_seed53_budget24000",
+        "method": "tcn_huber",
+        "seed": 53,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/tcn_huber_seed53_budget24000.npy",
+        "sha256": "5d33b662b08d26dad5ca2628c4add30f36f7f1da455cc797212833e8513474fc"
+      },
+      {
+        "case_id": "tcn_huber_seed54_budget24000",
+        "method": "tcn_huber",
+        "seed": 54,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/tcn_huber_seed54_budget24000.npy",
+        "sha256": "92536435db8d028a3b12ecf553cd14aea7ff1f20aa3d11d461700c5ce8af9e92"
+      },
+      {
+        "case_id": "operator_huber_seed52_budget24000",
+        "method": "operator_huber",
+        "seed": 52,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/operator_huber_seed52_budget24000.npy",
+        "sha256": "f44177961a1c409917e9876126e9eb185445b48af46980a50bb81d353c4ce6c8"
+      },
+      {
+        "case_id": "operator_huber_seed53_budget24000",
+        "method": "operator_huber",
+        "seed": 53,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/operator_huber_seed53_budget24000.npy",
+        "sha256": "393e3292bcc08dcd553da2f5753ca5ea715a93f299dad3f94b04762e341f1e92"
+      },
+      {
+        "case_id": "operator_huber_seed54_budget24000",
+        "method": "operator_huber",
+        "seed": 54,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/operator_huber_seed54_budget24000.npy",
+        "sha256": "5e7f74c8a13b0189e23a0041d873c03db8450f51367bcff4a916a70d19b7e292"
+      },
+      {
+        "case_id": "fixed_clean_seed52_budget24000",
+        "method": "fixed_clean",
+        "seed": 52,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/fixed_clean_seed52_budget24000.npy",
+        "sha256": "7997b311a588b8ab6ceb5f942dfddcb042d942dc8322310989437a1d9254b32a"
+      },
+      {
+        "case_id": "fixed_clean_seed53_budget24000",
+        "method": "fixed_clean",
+        "seed": 53,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/fixed_clean_seed53_budget24000.npy",
+        "sha256": "33a8d24cff156c926a6c8489dfe5ee28315c7b93ed31799c40e4d6b0799b82c3"
+      },
+      {
+        "case_id": "fixed_clean_seed54_budget24000",
+        "method": "fixed_clean",
+        "seed": 54,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/fixed_clean_seed54_budget24000.npy",
+        "sha256": "fa4ac1597e655b1958d8bfa4f2319a6206e5f570fc8698cdb80b33a15b6ba32d"
+      },
+      {
+        "case_id": "context_huber_seed58_budget24000",
+        "method": "context_huber",
+        "seed": 58,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/context_huber_seed58_budget24000.npy",
+        "sha256": "acdea684d8765335874e3c21bcb7807510ac53ab8b5c8855ce2b8c563880e7c9"
+      },
+      {
+        "case_id": "context_huber_seed59_budget24000",
+        "method": "context_huber",
+        "seed": 59,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/context_huber_seed59_budget24000.npy",
+        "sha256": "1439ab93305518972dcf90ceb4a92d4e89c2d5a5d824f0d02e4f512036eb9677"
+      },
+      {
+        "case_id": "context_huber_seed60_budget24000",
+        "method": "context_huber",
+        "seed": 60,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/context_huber_seed60_budget24000.npy",
+        "sha256": "f0a25d055a35778d832608bc339261c404bb23b00d0ef7eb35b484eeb1525632"
+      },
+      {
+        "case_id": "fredf_context_seed58_budget24000",
+        "method": "fredf_context",
+        "seed": 58,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/fredf_context_seed58_budget24000.npy",
+        "sha256": "6665e172be7da903004a86d4665571418721e5f2b51a058e235a7d26769a713e"
+      },
+      {
+        "case_id": "fredf_context_seed59_budget24000",
+        "method": "fredf_context",
+        "seed": 59,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/fredf_context_seed59_budget24000.npy",
+        "sha256": "749b00a077797791fa65bd30cfe59cf686d571de1cb9305eb3ed0de2a4ce7e1c"
+      },
+      {
+        "case_id": "fredf_context_seed60_budget24000",
+        "method": "fredf_context",
+        "seed": 60,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/fredf_context_seed60_budget24000.npy",
+        "sha256": "4d00dbf5c1f4668dc18a9af2781f06a968860d0cb9d08dc98557d0efbff241a7"
+      },
+      {
+        "case_id": "tide_seed58_budget24000",
+        "method": "tide",
+        "seed": 58,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/tide_seed58_budget24000.npy",
+        "sha256": "c6879aef97315c1ea2214660f064db408144b570133a34d1fbada62793834468"
+      },
+      {
+        "case_id": "tide_seed59_budget24000",
+        "method": "tide",
+        "seed": 59,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/tide_seed59_budget24000.npy",
+        "sha256": "cc5bd1204d4068bc0fc56da1d9d3f6b3af95706766edbeb269c3dc8483c6e450"
+      },
+      {
+        "case_id": "tide_seed60_budget24000",
+        "method": "tide",
+        "seed": 60,
+        "path": "experiments/exp139_bdg2_sealed_final/results/final_20261122_023117_690205/predictions/tide_seed60_budget24000.npy",
+        "sha256": "44811946de55b365d6f3ba7bcbcb163f9d8dad8df7b34b7ffec1fa0333c441e0"
+      }
+    ]
+  },
+  "methods": [
+    {
+      "id": "weekly_seasonal",
+      "label": "Weekly seasonal"
+    },
+    {
+      "id": "seven_day_mean",
+      "label": "Seven-day mean"
+    },
+    {
+      "id": "daily_seasonal",
+      "label": "Daily seasonal"
+    },
+    {
+      "id": "persistence",
+      "label": "Persistence"
+    },
+    {
+      "id": "ridge",
+      "label": "Ridge"
+    },
+    {
+      "id": "ridge_balanced",
+      "label": "Balanced Ridge"
+    },
+    {
+      "id": "affine_huber",
+      "label": "Affine Huber"
+    },
+    {
+      "id": "lstm_huber",
+      "label": "LSTM"
+    },
+    {
+      "id": "tcn_huber",
+      "label": "TCN"
+    },
+    {
+      "id": "operator_huber",
+      "label": "Operator"
+    },
+    {
+      "id": "fixed_clean",
+      "label": "FixedRead"
+    },
+    {
+      "id": "context_huber",
+      "label": "Context patch"
+    },
+    {
+      "id": "fredf_context",
+      "label": "Context + FreDF"
+    },
+    {
+      "id": "tide",
+      "label": "TiDE (BDG2)"
+    }
+  ],
+  "focus": [
+    "context_huber",
+    "fredf_context"
+  ],
+  "rendering": {
+    "fallback_site_packages": null,
+    "matplotlib_version": "3.11.2"
+  }
+}

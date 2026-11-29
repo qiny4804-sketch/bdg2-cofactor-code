@@ -1,0 +1,324 @@
+{
+  "experiment": "EXP134",
+  "title": "BDG2 cross-building empirical audit",
+  "historical_runs": {
+    "124": {
+      "path": "experiments/exp124_bdg2_forecast_confirmation/results/forecast_confirmation_20261118_212701_388060",
+      "source_sha256": "df68524138f08e934cf2d78791de22be940e7aefef82aadc71558bae5f4c3bac",
+      "output_sha256": "259642e0dc66bd6672554ced8ccda87a40c7a33770d0ddcccc4e6d8cca182d88"
+    },
+    "129": {
+      "path": "experiments/exp129_bdg2_distribution_auxiliary/results/distribution_auxiliary_20261119_232536_618056",
+      "source_sha256": "e67e521478d47de296ea5e5ca1b181abd45f62b3b4767f1d3f35a6b0dab1d26d",
+      "output_sha256": "9505fc8efd54d4937b9135ed0b8868d2e71c1ecc5e441d62323c360f6092e3b6"
+    },
+    "130": {
+      "path": "experiments/exp130_bdg2_detached_crps_confirmation/results/detached_crps_confirmation_20261120_151426_213670",
+      "source_sha256": "f09424f14bd7ee037e7a94705b997deed8cd124c3c1a3b89db69095a3cbb7d46",
+      "output_sha256": "62fbd0232cc709456c444bc3b302740306871395c30d5d61a9d77c1bda815e1f"
+    },
+    "133": {
+      "path": "experiments/exp133_bdg2_building_risk/results/building_risk_20261120_223307_469710",
+      "source_sha256": "7f689fd2b250ae92982a6592e38f51ad7ad9715e7d38936c05b9fa9fd97147a6",
+      "output_sha256": "2164ac7198d3c9d1331eb923d82f8a3543159a80fff16c7d87192a47f808713c"
+    }
+  },
+  "copied_sources": [
+    {
+      "file": "legacy_models.py",
+      "source": "experiments/exp133_bdg2_building_risk/results/building_risk_20261120_223307_469710/source/legacy_models.py",
+      "sha256": "5127b0cd423d01662b580f43c6d3e19e812df150350a71ee437f7839171f6298"
+    },
+    {
+      "file": "legacy_ablation_model.py",
+      "source": "experiments/exp133_bdg2_building_risk/results/building_risk_20261120_223307_469710/source/legacy_ablation_model.py",
+      "sha256": "1566bac9ed3f1148a246b2b1aa237def748a398be0e2c808a8b99c3a9f85d4f0"
+    },
+    {
+      "file": "legacy_metrics.py",
+      "source": "experiments/exp133_bdg2_building_risk/results/building_risk_20261120_223307_469710/source/legacy_metrics.py",
+      "sha256": "2b7884d484224146e237437cac6c77f1b9ae433ac8d673c96d2038e214e89a1b"
+    },
+    {
+      "file": "reference_metrics.py",
+      "source": "experiments/exp133_bdg2_building_risk/results/building_risk_20261120_223307_469710/source/metrics.py",
+      "sha256": "5eecb7997d7398f85009cf454297eccd350ecb9557f1983505f4ab483a769e5f"
+    },
+    {
+      "file": "conditioning.py",
+      "source": "experiments/exp133_bdg2_building_risk/results/building_risk_20261120_223307_469710/source/conditioning.py",
+      "sha256": "a9b22e7df4d729f0e237152b777d8bd140eec33a1071b7bc685831d114af6bcf"
+    }
+  ],
+  "inputs": {
+    "cache_parent": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045",
+    "parent_manifest_sha256": "19b07e430b99adb64c67731f88a4f92225d120ff8bab7cfcfbba9f4e49f95c87",
+    "caches": {
+      "fit": {
+        "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/data/fit.npz",
+        "sha256": "a709b0da46bae2794cc5cb9b84ad11abe91c061d4202410edbe00dae150b68e2",
+        "n_origins": 279668,
+        "n_buildings": 822,
+        "n_sites": 10,
+        "year": 2016,
+        "feature_sha256": "e5f69d7983e5d91a9498205088fe3140f8f47725a043d3154ac08477fd22f975",
+        "augmented_sha256": "0280fb0bd0d448a4145d52b54bf38de1035fab639c2ce8a28e46ec0dfadab537"
+      },
+      "monitor": {
+        "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/data/monitor.npz",
+        "sha256": "bb588310492db37d295d8c3b41bdade5436025c30cd083012cee68248f629946",
+        "n_origins": 269859,
+        "n_buildings": 797,
+        "n_sites": 9,
+        "year": 2017,
+        "feature_sha256": "d2ca0668cebbe271c4868d17e57be82cab4fe1445de4843e9b87b97dcdf97d10",
+        "augmented_sha256": "789c112c1ae4644671de8d279c9081b9b434ba91183d5d249cd632e77e4d0f15"
+      },
+      "external_development": {
+        "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/data/external_development.npz",
+        "sha256": "100172cfa087c89e77b04e5379fe3a5cac3db7d93a7786268d335ec4b4611323",
+        "n_origins": 137695,
+        "n_buildings": 441,
+        "n_sites": 5,
+        "year": 2017,
+        "feature_sha256": "21ad86747cdc09a955f4cc94709e9e434da8087a206f5932799c519de7279f63",
+        "augmented_sha256": "7d026554f292b8c3585eaf2ed55e2199318da5980efa4ead7275e58fbdcda1d5"
+      }
+    },
+    "official_electricity": {
+      "path": "data/external_candidates_20261021/bdg2/electricity.csv",
+      "bytes": 174239039,
+      "sha256": "039d909d8981e2d69eaeb366144e6ab7e84fa5e7e216aee42bddd95384a66418"
+    },
+    "metadata": {
+      "path": "data/external_candidates_20261021/bdg2/metadata.csv",
+      "bytes": 272024,
+      "sha256": "992d0b29f24f96ad4332bc4dbb534b7bdd7dd2689aad093f94e93068ecddca02"
+    },
+    "site_split": {
+      "path": "data/external_candidates_20261021/bdg2/prospective_site_building_split.json",
+      "sha256": "258a60006acecca85b26ca3d73714e9fd41aab206617507644cbfdc99b57e20f"
+    },
+    "monthly_indices": {
+      "path": "experiments/exp57_bdg2_monthly_monitor/results/benchmark_20261022_172416_153045/monitor_indices_monthly24.npy",
+      "sha256": "993ab46b2cbef9acc18d290217351086ecd41fe3b7aca0e05b9119e95175d181"
+    }
+  },
+  "methods": [
+    {
+      "id": "weekly_seasonal",
+      "label": "Weekly seasonal",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "seven_day_mean",
+      "label": "Seven-day mean",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "daily_seasonal",
+      "label": "Daily seasonal",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "persistence",
+      "label": "Persistence",
+      "run": "124",
+      "kind": "fixed",
+      "seeds": [
+        null
+      ]
+    },
+    {
+      "id": "ridge",
+      "label": "Ridge",
+      "run": "124",
+      "kind": "ridge",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "ridge_balanced",
+      "label": "Balanced Ridge",
+      "run": "124",
+      "kind": "ridge",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "affine_huber",
+      "label": "Affine Huber",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "lstm_huber",
+      "label": "LSTM",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "tcn_huber",
+      "label": "TCN",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "operator_huber",
+      "label": "Operator",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "fixed_clean",
+      "label": "FixedRead",
+      "run": "124",
+      "kind": "neural",
+      "seeds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "context_huber",
+      "label": "Context patch",
+      "run": "130",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "fredf_context",
+      "label": "Context + FreDF",
+      "run": "130",
+      "kind": "neural",
+      "seeds": [
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "sites_dev": [
+    "Bull",
+    "Cockatoo",
+    "Gator",
+    "Panther",
+    "Wolf"
+  ],
+  "sealed_sites": [
+    "Bobcat",
+    "Lamb",
+    "Peacock"
+  ],
+  "horizons": [
+    6,
+    12,
+    24
+  ],
+  "history": 168,
+  "budget": 24000,
+  "batch_size": 128,
+  "scale_groups": {
+    "quantiles": [
+      0.3333333333333333,
+      0.6666666666666666
+    ],
+    "method": "linear",
+    "min_buildings": 20,
+    "min_sites": 2,
+    "labels": [
+      "Low",
+      "Medium",
+      "High"
+    ]
+  },
+  "planned_contrasts": [
+    [
+      "context_huber",
+      "ridge_balanced"
+    ],
+    [
+      "fredf_context",
+      "context_huber"
+    ]
+  ],
+  "examples": {
+    "methods": [
+      "weekly_seasonal",
+      "ridge_balanced",
+      "context_huber",
+      "fredf_context"
+    ],
+    "rule": "First eligible building ID per development site; lower chronological median for even counts"
+  },
+  "inference": {
+    "reload_size": 1024,
+    "batch_size": 128,
+    "warmups": 3,
+    "repeats": 9,
+    "scope": "prebuilt CPU windows to raw kWh CPU arrays"
+  },
+  "tolerances": {
+    "metric_atol": 1e-09,
+    "metric_rtol": 1e-12,
+    "ridge_reload_atol": 1e-05,
+    "ridge_reload_rtol": 1e-07
+  },
+  "publication_gap": {
+    "tide": "Independent follow-up under a new experiment ID after source and license review",
+    "final": "Sealed"
+  },
+  "historical_scope": {
+    "124": "Primary strong controls; structure-search candidates archival",
+    "129": "The 55/56/57 context pair is an earlier cohort; distribution objectives are archival",
+    "130": "Context pair 58/59/60; detached CRPS archival",
+    "133": "Confirms inherited case identity; risk-weighted methods archival"
+  },
+  "rendering": {
+    "fallback_site_packages": null,
+    "matplotlib_version": "3.11.2"
+  }
+}

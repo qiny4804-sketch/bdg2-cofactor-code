@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+/LOCAL_INPUTS/
+/data/
+**/results/
+**/artifact_cache/
+*.npz
+*.pt
+*.pth
